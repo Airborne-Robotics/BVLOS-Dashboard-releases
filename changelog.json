@@ -2,6 +2,929 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.157.0",
+			"date": "2026-12-10",
+			"highlights": [
+				"Admin, System, Setup: the Videosoft login and password the app asks the Bridge with are now there, under the Bridge address. Sign in asks the Bridge with what is typed and stores it only when it is accepted.",
+				"Setup has a new Video calls block: whether the station has a Daily key, and a field to give or replace it. The key is checked with Daily before it is stored.",
+				"Admin, Inspections, Solar: the values that are not on the drawing are now under it, across the whole card in columns, instead of a long list beside an empty space.",
+				"Connection: the two cards under the map are as tall as what they say. The facts of a stop are in columns, a long value has the whole width, and the buttons of a stop are on its title line.",
+				"The aircraft tabs of Connection and Setup are all drawn as tabs, also the ones not chosen and the one that adds an aircraft."
+			]
+		},
+		{
+			"version": "0.156.0",
+			"date": "2026-12-09",
+			"highlights": [
+				"Link Tester redesigned: each measured part of the link is a row with its figures beside its name and its own trace of the last five minutes, all on one time axis.",
+				"The two totals come first: Control round trip (ground station to autopilot and back) and Video delay (one way), over a small diagram of the way that shows what each latency covers. Each stream also shows its own delay.",
+				"Link Tester charts: labels no longer overlap, and a choke started while another runs (or one that is refused) no longer leaves its band on the charts.",
+				"Connect page: the sun under the Weather row of Station status, with its height over the day, where it is now and the time to sunset.",
+				"A function that is locked (Admin, Access) now hides its settings, its manual sections and its missions on the Connect page too.",
+				"Console: Clear is a small icon on each section title instead of a row of its own."
+			]
+		},
+		{
+			"version": "0.155.0",
+			"date": "2026-12-08",
+			"highlights": [
+				"Admin, Inspections, Solar: \"Same facing within\" sets how many degrees two strips may differ and still count as facing the same way when a plan is split into parts (default 10).",
+				"The Solar panel tooltip for \"or a new facing\" shows the margin in use."
+			]
+		},
+		{
+			"version": "0.154.0",
+			"date": "2026-12-07",
+			"highlights": [
+				"Solar panel, Flights: set what ends a part right there (flight time, panels, commands, a new facing), saved for the next plans too.",
+				"Flight time of a part: a fixed time, or a share of the selected aircraft's battery (its Max flight time), with the minutes it gives.",
+				"Each part is listed with its strips, time, panels, commands and what ended it.",
+				"Mission items are now called commands."
+			]
+		},
+		{
+			"version": "0.153.0",
+			"date": "2026-12-06",
+			"highlights": [
+				"Solar: the panel shows how many parts a plan is flown in, always in complete strips, with the same panel names and probes.",
+				"Admin, Inspections, Solar: set when a plan is split (flight time, panels per part, mission items, one strip orientation per part).",
+				"Every part starts and ends at the same home point as the whole plan."
+			]
+		},
+		{
+			"version": "0.152.0",
+			"date": "2026-12-06",
+			"highlights": [
+				"Save mission: every probe in the companion file now also says how far in front of the panel to hover (distanceM) and the camera angle down while probing (gimbalDeg, from Admin, Inspections, Solar)."
+			]
+		},
+		{
+			"version": "0.151.3",
+			"date": "2026-12-06",
+			"highlights": [
+				"Save mission: the first-person view of each probe no longer shows the ground grid lines of the 3D world, which looked like marks on the picture."
+			]
+		},
+		{
+			"version": "0.151.2",
+			"date": "2026-12-02",
+			"highlights": [
+				"Fix: on the AIR8 the camera tilt stops when the key or button is let go and stays where it was left, instead of slewing on to its end."
+			]
+		},
+		{
+			"version": "0.151.1",
+			"date": "2026-12-02",
+			"highlights": [
+				"Fix: the camera tilt moves only while the key or button is held, starting gentle on every press. Since v0.149.2 each press started faster than the last and the camera ran to its end."
+			]
+		},
+		{
+			"version": "0.151.0",
+			"date": "2026-12-02",
+			"highlights": [
+				"Save mission: each probe now has more pictures for other screens: without the drawings on top, without the farm minimap, and quarter-size copies for a small screen such as a corner of the radio.",
+				"Save mission: each probe also has a first-person view of the moment of probing, the simulator's 3D world seen from the point to hover at, facing the panel, with that panel in amber and named.",
+				"Save mission is much faster: the map is fetched once for all the pictures, and they are made together.",
+				"Control panel: every section folds. Motors stays open while the aircraft is armed, and Manual control while the joystick or keyboard is armed.",
+				"Ground Comms: losing the internet no longer fills the server log with errors; the call service is simply reported as not reachable."
+			]
+		},
+		{
+			"version": "0.150.0",
+			"date": "2026-12-01",
+			"highlights": [
+				"Zoom through the video system: the zoom buttons of the controller, the O and P keys and the zoom arrows of the Control panel now also work on an aircraft with no zoom channel, by zooming the picture through the Videosoft Bridge.",
+				"Bridge panel: gateway and stream are chosen in one tree, with the facts of the chosen stream beside it. Every section folds, and the state of the Bridge is a dot beside the title, with words only when it does not answer.",
+				"Bridge panel, camera movement: one control for each thing that moves (a pad for pan and tilt, the zoom with its own speed, one speed for both), a switch that turns the pad on and a switch for a move that runs until it is stopped.",
+				"Bridge panel, profiles: the list shows the bit rate as a number, uses the width of the panel, folds, and shows the change from the old profile to the new one when it is sent.",
+				"Control panel: titled sections (Motors, Flight mode, Speed, Manual control, Inclination, Channels). \"No drone connection\" and the messages about control have places of their own, so they no longer move the controls.",
+				"Channels show what each one is for where it is known (pitch, yaw, camera tilt). The LTE tooltip in the header no longer flickers."
+			]
+		},
+		{
+			"version": "0.149.2",
+			"date": "2026-12-01",
+			"highlights": [
+				"Safety fix: a controller trigger or button already pressed when the controller is connected never commands the camera. It counts only after it has been let go once.",
+				"Safety fix: camera buttons mapped on the controller for something the aircraft does not have (zoom or pan on the AIR8) send nothing. Before, they kept its camera tilt channel overridden while held.",
+				"Each camera control sends only its own channel. The other camera channels stay with the radio until their own control is used.",
+				"A controller trigger that does not rest at zero no longer counts as pressed for the camera."
+			]
+		},
+		{
+			"version": "0.149.1",
+			"date": "2026-12-01",
+			"highlights": [
+				"Safety fix: what the aircraft answers to a command is now read correctly. Before, a refused arm, mode change, fly here or speed on a real aircraft could show as accepted.",
+				"Link Tester: the autopilot latency is measured with a question it confirms, so it also works on aircraft that filter messages on board, and its Lost % counts only unanswered questions.",
+				"Bridge panel: Digital PTZ can be seen and turned on or off, and the pan, tilt and zoom controls work with it on a camera that is not PTZ.",
+				"Video overlay: GPS shows -- when the aircraft sends no GPS details, instead of a red NO.",
+				"Large interface sizes: Admin uses the width of the screen, its tabs and cards no longer overflow, and the Connect status card no longer covers the name."
+			]
+		},
+		{
+			"version": "0.149.0",
+			"date": "2026-12-01",
+			"highlights": [
+				"Link Tester: a Link section with the latency and losses to the onboard computer, from the aircraft to the internet, and to the autopilot, over the last five minutes. It needs no tester and installs nothing on the aircraft.",
+				"The same section shows the traffic going up and down the aircraft link, and marks on its charts where the link changed between LTE and satcom.",
+				"It measures only while the panel is open, less often on satcom, and never on the simulator."
+			]
+		},
+		{
+			"version": "0.148.0",
+			"date": "2026-11-30",
+			"highlights": [
+				"Setup wizard: three steps (Video calls, Videosoft, Aircraft), each with its light. Videosoft is drawn as the path from this app to the video cloud, and a gateway the account sees is added with one press. Finish opens the live Connection map.",
+				"Running the wizard again opens with what is stored and changes nothing that is not edited: the aircraft, their ports, settings and passwords are kept.",
+				"A station can have no aircraft (the simulator works without one): a new install starts that way, the last aircraft can be removed, and Connect, Connection and Setup offer to add one. Existing stations keep theirs.",
+				"Bridge panel: choosing a profile shows Send on its row. The result is above the list, and the double click and the button under it are gone.",
+				"Fix: choosing the only aircraft of a station again always starts asking for its telemetry."
+			]
+		},
+		{
+			"version": "0.147.0",
+			"date": "2026-11-30",
+			"highlights": [
+				"Admin, System, Setup: the aircraft, its onboard computer and its link terminal each have their own Save and Revert. A link terminal can be saved before the onboard computer is set, and the top line says which boxes are still to save.",
+				"Link Tester: it can be about half as tall. Rows are tighter, the charts fit the height of the panel, and the line about the missing tester is in the title bar. Explanations moved to tooltips and the information button.",
+				"Bridge panel: it can be narrower, and long stream addresses no longer stretch it."
+			]
+		},
+		{
+			"version": "0.146.1",
+			"date": "2026-11-30",
+			"highlights": [
+				"Header link: it shows ? as soon as a reading fails or a change of link is asked for, instead of going on with the old link.",
+				"Link reading: logins to the aircraft are lighter and have the time a satellite link needs, and a short silence no longer drops the connection.",
+				"Satcom control (still locked until its bench test is complete): the return to LTE is now done by the terminal itself, after 2 minutes without this station, and it refuses to switch to a satcom that is slow or not answering."
+			]
+		},
+		{
+			"version": "0.146.0",
+			"date": "2026-11-29",
+			"highlights": [
+				"Admin, System is now two sections instead of six. Connection draws the whole path between an aircraft and this app, live (autopilot, onboard computer, link terminal, link out, video cloud, Bridge, this app, Mission Planner), marks the first stop that is broken and says what to do about it.",
+				"Connection: the link in use is drawn on the link itself (LTE with its signal, satcom, Wi-Fi or wired), together with the direct path used to read it (VPN or this network). Pressing a stop shows what is known of it, and the full list of Bridge checks opens from the Bridge stop.",
+				"Setup holds everything typed about the aircraft of a station, each thing once: name, Videosoft id and tunnel port, the onboard computer (two addresses, the one in use marked), the link terminal if there is one, and the Bridge on this computer with its Bridge file. Each box has its own Test.",
+				"Aircraft can be added from the gateways the Videosoft account sees, renamed without losing their ports or settings, removed, and exported to a file that another computer imports. Passwords are kept per aircraft and are never in that file.",
+				"New diagnoses: the VPN looks off on this computer, the aircraft is online but its onboard computer does not answer, and another program is receiving the telemetry of this aircraft.",
+				"Connect page: the feature badges sit further apart and rest dimmer."
+			]
+		},
+		{
+			"version": "0.145.0",
+			"date": "2026-11-27",
+			"highlights": [
+				"Panels that touch can be resized together: the middle of the edge they share is a divider that moves both (one grows, the other shrinks). The cursor changes to a divider there and a blue bar marks the stretch.",
+				"The ends of a shared edge, the rest of the edge and the corners still resize one panel alone.",
+				"A video beside a panel follows the panel edge too, keeping the shape of its picture. A panel stops where its neighbour reaches its smallest size."
+			]
+		},
+		{
+			"version": "0.144.0",
+			"date": "2026-11-27",
+			"highlights": [
+				"Header: a link cell says which link the aircraft is on (LTE with its signal, satcom, Wired, Wi-Fi or Other; red when there is none) and carries the message rate. It is read from the aircraft terminal, or from a gateway Pi on the same network. Admin, System has the settings.",
+				"The Bridge API tester is now the Bridge panel (developer mode): the stream is chosen with tabs, and everything about it sits in one frame: camera and profile, photos and live video, pan, tilt and zoom held on a pad that stops on release, saved camera positions, live or recorded, and addresses. Recordings and the gateway list sit under it, and every request of the collection is still in the Inspector.",
+				"Bridge panel: a change shows the value the Bridge reports and follows it until the Bridge confirms it, or says when the gateway went back to its own. On a fixed camera the movement controls and saved positions are off. A double click on a profile sends it.",
+				"Link Tester: the charts scroll smoothly with each line reaching the right edge and its current value at its end; the Arrived at ground station columns are tinted and the charts carry the same mark; the Arrived FPS colour key is behind an info button.",
+				"Simulator: the Control panel channel bars show the stick input on channels 1 to 4, as on a real flight controller.",
+				"Connect page gateway cards count video streams, not cameras."
+			]
+		},
+		{
+			"version": "0.143.0",
+			"date": "2026-11-27",
+			"highlights": [
+				"IMPORTANT, camera channels: commands on RC channels 9 and above (the Rugged zoom on channel 10) were sent in the wrong layout and never reached the aircraft correctly; they are now sent as the flight controller reads them, and the motor interlock (channel 11) guard watches the right bytes. The AIR8 gets camera pitch on channel 6. Before using the Rugged zoom or the AIR8 pitch in flight, check them on the bench with the aircraft DISARMED and the channel monitor open: only that channel may move, channel 11 must not.",
+				"Functions are unlocked with a code in Admin, Access (Ground comms, Solar inspection, Wind inspection, Link test), in one list with Active control and Developer mode. After updating, the Ground Comms call is hidden until its code is entered there.",
+				"New Connect page: the globe with every navigation satellite the receiver can see, a badge for each unlocked function (Comms joins the call, Solar and Wind open their planner on the simulator), and connecting to a gateway now dives to that aircraft, not to the previous source.",
+				"Solar: the panel shows the estimated flight time and warns when a plan needs more than the battery less its reserve; new plans start with the offset the geometry suggests; heights are in 0.1 m steps and labelled as above take-off; settings are grouped, and the Layout table takes Delete, Backspace and Space on a selected row.",
+				"Admin, Inspections: the Solar and Turbines settings are typed or dragged on a drawing, with what each value means beside it. Admin, Hangar: each aircraft card shows its channel mapping.",
+				"Link Tester works on an aircraft with no tester: it shows what the Videosoft Bridge receives (resolution, frame rate, bitrate, latency), streams can be switched off, and Admin, Link Stresser says whether the tester is saved and connected."
+			]
+		},
+		{
+			"version": "0.142.1",
+			"date": "2026-11-25",
+			"highlights": [
+				"Admin, Access: the switch is the only control (no separate Go Active or Unlock button), and the switches line up with their passphrase field.",
+				"Each Access row reads \"Title: description\" on one line; below the switches only errors and the empty passphrase reminder appear."
+			]
+		},
+		{
+			"version": "0.142.0",
+			"date": "2026-11-25",
+			"highlights": [
+				"Single solar panels can be edited: double-click a row on the map to move, raise or turn one panel that stands differently from the rest. The mission, the overlap check and the simulator follow each edited panel.",
+				"Save mission (.zip) gives one file for the drone: the mission, a companion file naming the panels in every picture and the probe points, and a picture per probe showing where to hover and which way to look.",
+				"Probes are shown on the map with a camera arrow and a sight line to their panel, and each probe in the list has a button to see its picture. Clear all removes them in one go.",
+				"The satellite map is sharper: the finest photos where they exist, a closer view of the next level where not, never a grey tile.",
+				"Mission panel: a Resume from picker with Go beside Start / Stop / Restart, a filter by item type for the waypoints table, and the map view kept exactly across reloads.",
+				"Simulator: a finished mission holds in AUTO like a real drone, so Start is greyed out; Stop then Start flies it again from the first waypoint."
+			]
+		},
+		{
+			"version": "0.141.0",
+			"date": "2026-11-23",
+			"highlights": [
+				"A new Solar inspection panel plans a mission over a solar field: draw the rows on the map, mark each leg as over panels or transit, set the panels per row, which way they face and how far from the row to fly, then save the plan, save it as a .waypoints file or send it to the simulator.",
+				"Inspection modes: Fly over or Stop and go, Photos or Video. A picture is taken at every panel or one for a group of panels, Stop and go can take several pictures at each stop, and the simulator shows the field, lights up the current panel and keeps the pictures in a Results gallery.",
+				"A panel model (its size, edge heights and tilt) checks the plan for panels that would overlap and is what the simulator builds. Probe panels can be picked to line the mission up with the real field.",
+				"The Mission panel is split into sections, with a Show on map filter for each kind of mission item and for the drone trace, which now also fades with time. Text messages and pictures reported by the aircraft are listed under Messages.",
+				"Admin, Inspections has Turbines and Solar sections with the simulator start altitude, interface size moved to a new Display tab, and the video overlay can hide the waypoints and route in the simulator view."
+			]
+		},
+		{
+			"version": "0.140.2",
+			"date": "2026-11-12",
+			"highlights": [
+				"Panels are easier to resize: the edges and corners you grab to resize are larger, and the top of a panel stays reserved for dragging it, so you no longer have to aim at a thin line. On panels that scroll, the scrollbar no longer gets in the way of the resize edge."
+			]
+		},
+		{
+			"version": "0.140.1",
+			"date": "2026-11-11",
+			"highlights": [
+				"Bridge setup file: type the CCS password right where it goes in the bridgeconfig.json preview. It stays hidden on screen.",
+				"Copy and Download stay off until the password is in, so a file without it can no longer be saved by mistake."
+			]
+		},
+		{
+			"version": "0.140.0",
+			"date": "2026-11-11",
+			"highlights": [
+				"Admin > System is tidier and more compact: the most used sections come first (Access, Gateways, Link Stresser), and every button has the same look.",
+				"Access shows two clear switches, Observer or Active and Locked or Unlocked, with the passphrase next to them.",
+				"Bridge setup file: the data path is drawn as a picture, YOUR_PASSWORD_HERE is highlighted in the file, and the steps to install it are numbered.",
+				"The Use these gateways in the app button (Bridge setup file) now keeps each gateway's ports and Link Tester address; before, it could reset them.",
+				"The Videosoft Bridge section drops the fallback fields, which setup already sets."
+			]
+		},
+		{
+			"version": "0.139.1",
+			"date": "2026-11-11",
+			"highlights": [
+				"When the simulator starts but sends no telemetry, Source shows the same card as a gateway with no uplink: what to check, Try again and a link to the Logs.",
+				"For testing: press Q on Source to show the no-uplink card for AIR6-GW-1."
+			]
+		},
+		{
+			"version": "0.139.0",
+			"date": "2026-11-11",
+			"highlights": [
+				"Admin > Link Stresser has an install helper: the steps to install or update the tester on the chosen Pi, filled in with its address, each with a Copy button.",
+				"The helper links the installer for the version this app expects, and on Windows opens a terminal for the copy and login steps (you type the Pi password there; it is never stored).",
+				"Test now also shows which tester version the Pi runs, and says when it needs an update."
+			]
+		},
+		{
+			"version": "0.138.0",
+			"date": "2026-11-11",
+			"highlights": [
+				"Link Stresser: each gateway can again be reached Over WireGuard or on the Same Wi-Fi as the Pi, and keeps its own address for each route (the known address is suggested, e.g. GW-2 over WireGuard).",
+				"Admin > System lists every gateway with its ports and link tester in one table, so two drones are easy to check at a glance.",
+				"The Videosoft Bridge now has a single address field; the settings used when no gateway is selected moved under Advanced.",
+				"The log level now really filters the logs. It moved to the Logs tab and applies at once.",
+				"The Logs tab says what it shows and where the daily log files are saved."
+			]
+		},
+		{
+			"version": "0.137.0",
+			"date": "2026-11-11",
+			"highlights": [
+				"Source page: when a gateway sends no telemetry, a card says which one, what to check, restarts the video bridge with progress and result, and offers Try again on the same gateway. Its buttons now respond (they took no clicks before).",
+				"Link Stresser in Admin: Test says whose Pi an address belongs to, and a Pi that belongs to another gateway cannot be saved for this one. The fixed preset addresses are gone, and the form opens on the gateway you are connected to.",
+				"Downloads (example missions) no longer risk an internal error when a connection is cut halfway; they resume as before."
+			]
+		},
+		{
+			"version": "0.136.0",
+			"date": "2026-11-11",
+			"highlights": [
+				"Link Tester per gateway: each drone's Pi has its own tester address, set in Admin under Link Stresser by picking the gateway; the Link Tester uses the selected gateway's.",
+				"The Network Flow diagram draws a link-tester line to each gateway that has one, moving only when that Pi answers.",
+				"Expects stresser 1.1.0, installed on a Pi from one file with one command; the manual has the steps and the install guide is in the repository's setup notes.",
+				"Admin Models: Refresh says what it found, and a GitHub token can be saved there to list the models on the release."
+			]
+		},
+		{
+			"version": "0.135.1",
+			"date": "2026-10-27",
+			"highlights": [
+				"Fixed: enabling the fence on a real drone said \"Home is not set yet\" although the map showed home. The app now asks the drone for its home, as other ground stations do.",
+				"Orbit plan: Orbit or Measure while flying manually on one row, one status line, tidier spacing.",
+				"\"Fly in front of the rotor when done\" (was Position for inspection); the orbit options are greyed out while measuring by hand."
+			]
+		},
+		{
+			"version": "0.135.0",
+			"date": "2026-10-27",
+			"highlights": [
+				"While measuring by hand, the map draws a sight-line from the drone to the turbine.",
+				"The simulator now takes off to and hovers at 160 m.",
+				"A new geofence starts with a 200 m ceiling.",
+				"The Speed card always says its target applies in AUTO and GUIDED only (not the joystick).",
+				"The turbine list's \"in frame\" tag agrees with the picked turbine and ignores closed videos.",
+				"Measure while I fly round is in the brand colour."
+			]
+		},
+		{
+			"version": "0.134.0",
+			"date": "2026-10-27",
+			"highlights": [
+				"Measure while I fly round: when the pilot flies round a turbine by hand, press it before the arc and Stop measuring after; the arc becomes a row in Results (flown by hand) with the facing, confidence and coverage.",
+				"The Geofence panel's preview shows the turbine exclusion zones as red circles next to the safe cage, since both go up in the same fence."
+			]
+		},
+		{
+			"version": "0.133.1",
+			"date": "2026-10-27",
+			"highlights": [
+				"Protect in Turbine inspection, with the drone outside the safe cage: the message now says the cage goes up with the turbine zones, and to fly inside it or clear it in Geofence if not needed.",
+				"Hovering the Turbine zones line shows the whole message when it is too long for two lines."
+			]
+		},
+		{
+			"version": "0.133.0",
+			"date": "2026-10-27",
+			"highlights": [
+				"Blade position: a new section in Turbine inspection measures where a turbine's blades stand from one picture (Measure blades), with the picture shown and every measurement listed.",
+				"Orbit facing without the Orbit programme: the Live line in Facing estimation shows the facing while the pilot flies round the turbine, and the map draws it.",
+				"Single picture measures the turbine picked in the panel; on a real camera the only turbine in the picture is taken as it.",
+				"Measure facing and Measure blades no longer wait for the turbine zones (they move nothing); the Orbit still does.",
+				"Hangar shows each drone's camera (SIYI A2 mini for now, marked assumed); Admin Models lists the models per method.",
+				"Turbine inspection panel: flat sections with collapsible titles, Turbine zones inside Turbines, nothing runs out of a narrow panel; simulator rotors can be stopped or spinning."
+			]
+		},
+		{
+			"version": "0.132.0",
+			"date": "2026-10-26",
+			"highlights": [
+				"Orbit plan: each pass has its own colour (its row and its circle on the map) and its own direction, clockwise or anticlockwise, with a button at the end of the row.",
+				"Drag an orbit circle on the map to change its radius. It stops at the minimum and at the edge of other turbines' exclusion zones.",
+				"Orbit radii never cross another turbine's exclusion zone: a typed radius, or the one set when you pick a turbine, moves to the nearest clear one and says so.",
+				"Altitude arrows in the orbit plan table (2 m a step), and the table styled like the turbine list.",
+				"Speed: drag or click the bar to pick the target; Set turns amber until the change is sent.",
+				"Turbine facing arrow in white, the same shape as the live estimate, both starting at the turbine ring."
+			]
+		},
+		{
+			"version": "0.131.1",
+			"date": "2026-10-26",
+			"highlights": [
+				"Moving the simulator to a farm or a searched place no longer leaves its mission behind: it gets a short take-off mission at the new point, so AUTO never flies back to the old place.",
+				"Move simulator to this farm asks for confirmation first.",
+				"A mission picked in Sim Control is left when the simulator is moved away from it."
+			]
+		},
+		{
+			"version": "0.131.0",
+			"date": "2026-10-26",
+			"highlights": [
+				"With a wind farm loaded, the drone cannot arm, take off, fly here, orbit, start the mission or use the joystick until the turbine zones protect it. Stop, RTL, LAND and disarm always work.",
+				"Turbine inspection starts with Turbine zones: one Protect button uploads, verifies and enables the fence. An Active station can override for one flight if the fence cannot be put on the aircraft.",
+				"Locked buttons in the Control panel show as locked, with the reason, instead of failing.",
+				"Pick a turbine facing on the map in the wind farm builder, and a cleaner builder table.",
+				"The speed control also shows on the simulator when no recorded video is playing.",
+				"The orbit progress lives in the inspection panel only; no more chip on the map or note in the Mission panel."
+			]
+		},
+		{
+			"version": "0.130.0",
+			"date": "2026-10-26",
+			"highlights": [
+				"Link Tester: the Pi line shows the tester version (red when it is not the expected one) and the live uplink it measures, Wi-Fi on the bench or LTE in the field.",
+				"Chokes are refused while the aircraft is armed.",
+				"On an LTE uplink, a drop or heavy packet loss needs a second tap, since it also cuts the link to the Pi.",
+				"A choke the Pi refuses now says why, instead of looking applied.",
+				"Works with the new tester release 1.0.0, installed on the Pi from a single verified package."
+			]
+		},
+		{
+			"version": "0.129.0",
+			"date": "2026-10-26",
+			"highlights": [
+				"New Bridge diagnosis in Admin, System: the signal path from the Bridge config file to this app, link by link, with what to fix when something is wrong. Also in the setup wizard and linked from the \"No uplink\" message.",
+				"The diagnosis shows the gateways online and their streams, and each tunnel live (learning, delivering, bytes each way). The tunnel this app keeps can be released for another station.",
+				"The app now reads the same bridgeconfig.json the Bridge uses, and warns when there are two copies.",
+				"Network Flow shows every configured gateway, lit when online.",
+				"Admin tidied: sections fold with a chevron, Hangar first and more compact, one Access section for Active control and Developer mode, Remap Joystick axes shows the sticks even with no controller."
+			]
+		},
+		{
+			"version": "0.128.0",
+			"date": "2026-10-22",
+			"highlights": [
+				"Orbits fly smoothly round the turbine instead of stopping every few metres, and at their own speed (set in Admin, Inspections, 5 m/s by default).",
+				"Admin, Inspections: set the orbit margin, how far outside a turbine zone an orbit keeps (2 m by default), shown on the map as an amber band round each zone.",
+				"Orbit radius limited from the zone minimum to 300 m; a value out of range is corrected with a message saying why.",
+				"The running orbit chip and the turbine fence warning now stay above the video and every panel.",
+				"While an orbit flies, the Mission panel says the mission on board is paused.",
+				"Dragging the drone off screen while following turns Follow off and keeps the map where you left it."
+			]
+		},
+		{
+			"version": "0.127.0",
+			"date": "2026-10-21",
+			"highlights": [
+				"Build a wind farm file on the map: click to add turbines, drag to adjust, then save it or use it straight away. Edit a loaded farm the same way.",
+				"Turbine facing is optional in the wind farm file. On the simulator, a turbine without one faces into the simulator wind, set in Sim Control.",
+				"Move simulator here: start the simulator at a searched point or at the loaded wind farm, clear of the exclusion zones.",
+				"The loaded wind farm can be saved to a file, and the Turbines buttons are now icons.",
+				"New Inspections tab in Admin to set the exclusion zone radius round every turbine.",
+				"Full circles and Position for inspection are on by default."
+			]
+		},
+		{
+			"version": "0.126.0",
+			"date": "2026-10-21",
+			"highlights": [
+				"Turbines on the map are marked by a ring the size of the rotor, clear inside, so on satellite imagery it wraps the real turbine at any zoom (with a minimum size when zoomed out).",
+				"The turbine picked in the Turbine inspection panel stands out: a brighter glowing ring, a slowly turning dashed ring around it and its name in a white chip.",
+				"Double-click a turbine in the panel list to centre the map on it. It lands where you keep your focus (the follow offset, if you set one), and a map search now lands there too."
+			]
+		},
+		{
+			"version": "0.125.0",
+			"date": "2026-10-21",
+			"highlights": [
+				"Map search in the Layout panel: type GPS coordinates (decimal, with N/S/E/W, or degrees, minutes and seconds) and press Enter to centre the map there with a pin. Works offline.",
+				"The same box finds our own things as you type (a turbine name, WP 3, home) and searches place names (OpenStreetMap) when you press Enter; each result says what kind of place it is.",
+				"A search turns follow mode off so the map stays where you sent it, recent searches are kept on this computer, and the search never sends the drone anywhere."
+			]
+		},
+		{
+			"version": "0.124.0",
+			"date": "2026-10-21",
+			"highlights": [
+				"Turbine exclusion zones: every loaded turbine gets an 80 m no-fly circle, drawn in red on the map, that the drone cannot enter at any height. The flight controller enforces it as part of the geofence, uploaded with or without a drawn area.",
+				"The geofence turns itself back on after landing whenever turbines are loaded. Disable turns the zones off too, so it asks you to confirm, and a red warning stays on the map while the turbines are unprotected.",
+				"Fly-here into a zone, or straight through one, is refused with the turbine named; orbits keep at least 92 m from the turbine and stay clear of the zones of other turbines; the Mission panel warns when the mission runs through a zone.",
+				"A breach inside a zone is named in the banner, and the Geofence panel shows how many zones there are and how many fit on the flight controller.",
+				"Fixed: saving any setting no longer resets an uploaded and verified geofence back to draft."
+			]
+		},
+		{
+			"version": "0.123.0",
+			"date": "2026-10-20",
+			"highlights": [
+				"Single picture results can be cleared with a Clear button next to Copy CSV (it asks once, and also empties Last measurements).",
+				"Turbine inspection: Turbine detection and Facing estimation sit side by side when the panel is wide enough, and Measure facing is at the bottom of its section, so there is no empty band at the top.",
+				"Nothing moves around any more when a turbine comes into or out of frame: the turbine list keeps its column widths and the Turbine box keeps its size.",
+				"Last measurements fits its box: the Error column no longer spills out."
+			]
+		},
+		{
+			"version": "0.122.0",
+			"date": "2026-10-20",
+			"highlights": [
+				"Wind farm file: the Turbine inspection panel lists every turbine of the farm (hub, rotor, distance, site facing); click one to pick it. Load file... loads a JSON file of turbines and Clear empties the list. An example with the current turbines is docs/wind-farms/green-valley.json.",
+				"The loaded turbines are used everywhere: on the map, for recognising turbines in the video, for orbits, and in the simulator view. The list is kept on the server, so it survives restarts.",
+				"The turbine the video is following is tagged \"in frame\" in the list, and clicking the picked turbine again keeps it picked.",
+				"While an orbit runs, the method in use stays marked even though it cannot be changed; the panel buttons line up their text."
+			]
+		},
+		{
+			"version": "0.121.0",
+			"date": "2026-10-19",
+			"highlights": [
+				"New Turbine inspection panel (its chip, or click a turbine on the map): detection on or off, the turbine, how the facing is measured, and every result, in numbered sections. The results and settings that were on the video and in its gear menu now live here.",
+				"Orbit programmes: fly as many clockwise circles as you like round a turbine, each with its own radius and altitude and each measured on its own. A results table shows every pass with its coverage ring, and can be copied as CSV. Position for inspection then goes in front of the rotor, at hub height when known, if the passes agree within 10 degrees.",
+				"The turbine you pick is the one tracked on the video, with an arrow at the edge of the picture when it is out of view; click a detection box to pick that turbine instead.",
+				"The map shows the facing estimate as an arrow on the turbine, amber while rough and green once settled, and keeps it until the facing is measured again. Single picture results show there too, and every measurement of the session is listed.",
+				"Developer mode can stay unlocked after a restart until you lock it, like Active control, and the Turbine inspection panel is saved with layouts.",
+				"Simulator: the aircraft climbs and descends like a real copter, so an orbit no longer seems to wait at the start while it changes altitude."
+			]
+		},
+		{
+			"version": "0.120.1",
+			"date": "2026-10-16",
+			"highlights": [
+				"Synthetic view: turbines are now drawn at their true size in the line-art look too, the same as the realistic look. They were shown at about 40%, which put the hub below a drone flying at 120 m when the real hub is at 165 m.",
+				"Synthetic view: turbines read as standing on the ground; the floor grid no longer shows through the tower, and the whole tower is visible down to its base.",
+				"Turbine name labels sit above the blade tips in both looks."
+			]
+		},
+		{
+			"version": "0.120.0",
+			"date": "2026-10-16",
+			"highlights": [
+				"Keyboard flying has its own settings per drone: how far a held key moves pitch, roll and yaw, and how long it takes to get there. The keyboard no longer uses the joystick response curve, so a held key gives exactly what is set (times Sensitivity).",
+				"Fixed: in flight, keyboard input reached full stick two to four times faster than intended, which made keyboard flying aggressive.",
+				"The tuning bench response preview now redraws when expo or travel cap change, sits at the top of the bench, and shows the curve of the active source (joystick or keyboard).",
+				"Facing estimate: the hand-entered turbine is gone from Details; Measure facing uses the turbine the video tracks."
+			]
+		},
+		{
+			"version": "0.119.0",
+			"date": "2026-10-16",
+			"highlights": [
+				"Resume a mission from a chosen waypoint: click a waypoint in the Mission list or on the map. Paused, the mission resumes there when it is started again; flying, you are asked first and the aircraft turns straight to it. A note warns when the aircraft is set to restart missions from the beginning (MIS_RESTART).",
+				"On simulator missions with recorded video, the video follows a waypoint jump and picks up in step on arrival, and missions far from London no longer drift away from their video.",
+				"Orbit: Stop also releases the nose and clears the line to the turbine, the coverage ring only shows what the current orbit has covered, and the yaw estimate stays fixed once the orbit ends.",
+				"Choosing a fly-here facing: clicking on a turbine or waypoint now sets the facing instead of cancelling the fly-here.",
+				"A panel moved slightly away from the bottom or right edge stays where it is dropped instead of snapping back."
+			]
+		},
+		{
+			"version": "0.118.0",
+			"date": "2026-10-16",
+			"highlights": [
+				"Facing estimate (developer mode, Single image estimator): Measure facing on the video takes one picture and runs the single-image estimator on the turbine the video tracks. The card shows the facing, confidence and time, with calculated vs true on the simulator.",
+				"Details opens a window with the picture and its keypoints, the inputs with where each comes from, the raw estimator output, the last five measurements and a turbine entered by hand. A turbine that is not in the picture is refused, never swapped for another.",
+				"On a real gateway the picture is the Bridge full-resolution still, or the stream snapshot when there is none.",
+				"Missions: video-only missions can be exported, a mission without a video says to link one, and the mission cards are compact (one row of buttons on a wide screen).",
+				"Dragging the Layout panel no longer shows a stray border under it."
+			]
+		},
+		{
+			"version": "0.117.0",
+			"date": "2026-10-16",
+			"highlights": [
+				"Speed now lives in the Control panel, under the flight modes, as its own card: a big live ground speed, a bar with the target marked on it, a minus and plus stepper and Set.",
+				"The highest speed you can pick is the aircraft's own mission cruise speed (WPNAV_SPEED), read from the aircraft and shown under the bar; 15 m/s if it cannot be read.",
+				"The speed card shows only on a real gateway, with or without a mission on board. On the simulator each mission flies its own speeds, which keeps the video and the map in step.",
+				"Set no longer gets stuck on waiting for the aircraft, and for an Observer it is disabled with the reason instead of being refused."
+			]
+		},
+		{
+			"version": "0.116.0",
+			"date": "2026-10-16",
+			"highlights": [
+				"Mission control shows the aircraft's live ground speed.",
+				"Change the speed while a mission flies: pick a target with minus and plus and press Set. The aircraft's answer (accepted, rejected or no answer) is shown under it.",
+				"Works on real aircraft (1 to 15 m/s, Active control needed) and on the simulator. On a real aircraft the target starts at the mission's planned speed, otherwise 8 m/s, and the mission's own speed items still apply when it reaches them."
+			]
+		},
+		{
+			"version": "0.115.0",
+			"date": "2026-10-15",
+			"highlights": [
+				"Link Tester: one table per stream showing the target profile, what arrives at the ground station over the link (coloured against the target) and what this screen shows, each with resolution, fps and bitrate, plus a resolution chart under the fps chart.",
+				"Link Tester: point at any chart to see the exact values and time at that moment; the automatic spike and drop flags are gone. Each choke run also records when the video was lost and when it came back.",
+				"Gateway online dots on the source picker now come from the Videosoft Bridge itself, and a gateway reporting a GPS fix appears on the map without being selected.",
+				"Bridge API tester: gateways, streams, cameras, profiles (with their size, fps and bitrate) and presets are picked from dropdowns filled from the Bridge; the list of past sends is gone.",
+				"Wind turbines show on the map only when the simulator flies a mission at the turbine site, with no toggle; the realistic simulator view option only appears on panels showing the simulator view.",
+				"Fixed the \"On this screen\" numbers staying empty when the Link Tester was opened a while after the video."
+			]
+		},
+		{
+			"version": "0.114.0",
+			"date": "2026-10-15",
+			"highlights": [
+				"One passphrase entry: going Active from the header chip also unlocks the staff tools on the Admin Missions tab in that browser. Unlocking the staff tools alone still never takes control.",
+				"Stepping down to Observer leaves the staff tools unlocked; use Lock on the Missions tab to hide them."
+			]
+		},
+		{
+			"version": "0.113.3",
+			"date": "2026-10-15",
+			"highlights": [
+				"Mission panel: an old \"Timeout waiting for mission count\" message no longer stays on screen once a later read has succeeded."
+			]
+		},
+		{
+			"version": "0.113.2",
+			"date": "2026-10-15",
+			"highlights": [
+				"Channels section: the channel stream is requested again every five seconds until data arrives, so a lost request over LTE no longer leaves the bars empty.",
+				"When the aircraft reports no RC input (radio off or out of range) the Channels section says so instead of waiting."
+			]
+		},
+		{
+			"version": "0.113.1",
+			"date": "2026-10-15",
+			"highlights": [
+				"Camera control works again on every drone: version 0.113.0 stopped the camera loop on the Rugged, the MT11 and the Light.",
+				"AIR4 Light: hold-to-move as before, and the app now keeps the camera where you leave it. The radio was pulling it to the stop whenever the app handed the channel back, which looked like snapping back.",
+				"A tap on a camera arrow always sends one command, even between keep-alive sends."
+			]
+		},
+		{
+			"version": "0.113.0",
+			"date": "2026-10-15",
+			"highlights": [
+				"AIR4 Light camera: the tilt arrows now move the camera step by step, a longer press moves it faster, and it stays where you leave it instead of snapping back. The CAM readout on the video shows the tilt as a percentage.",
+				"The camera goes back to the radio only when you release control, hide the tab, change drone or lose the link.",
+				"Pick the Hangar profile that matches the aircraft you are connected to: each profile drives its own camera channels, and the Rugged profile sends channels the Light uses for other things."
+			]
+		},
+		{
+			"version": "0.112.0",
+			"date": "2026-10-15",
+			"highlights": [
+				"Model workbench for developers: with developer mode unlocked, the overlay settings offer a Model dropdown that switches turbine detection between the bundled model and any installed one; detection restarts on the new file and the readout names the model running.",
+				"Admin has a Models tab (developer mode) listing the bundled model, the ones installed on this computer and the ones on the GitHub models release, with Download and Delete.",
+				"A Convert model workflow in GitHub Actions turns a checkpoint from the inspection team repo into the model file and manifest the app installs, so nobody needs Python locally.",
+				"An Estimator dropdown next to the model prepares the single-image way of reading the facing (coming in a later version); orbit stays the default."
+			]
+		},
+		{
+			"version": "0.111.1",
+			"date": "2026-10-15",
+			"highlights": [
+				"Turbine detection replaces the old object detection: the wind turbine model from the inspection team runs on the video feed and marks the nacelle, tower and blade tips live, while a coverage ring and readout show the estimated blade-plane facing as you circle a turbine.",
+				"The map has a wind farm site, Turbine Inspection, with eight named turbines and their facing arrows; clicking a turbine opens Orbit this, with radius and altitude sliders, and the drone flies to the circle and orbits nose-on until the estimate is ready.",
+				"Simulator: a developer Realistic view renders the turbines shaded under a sky at true scale, a Speed slider sets the cruise speed, the drone starts at the mission take-off altitude, and the Turbine Inspection mission is always in the list.",
+				"Mission library: a Video only option lets a recording be added without a route, and it plays as soon as the set is selected."
+			]
+		},
+		{
+			"version": "0.110.0",
+			"date": "2026-10-14",
+			"highlights": [
+				"The simulator synthetic view now shows the real RWE wind turbine (tower, nacelle and three-blade rotor) in place of the stick turbines, drawn in the same line-art style with the rotors turning.",
+				"The turbines sit at the same spots, wrap and spin as before; if the model cannot load, the stick turbines are shown instead."
+			]
+		},
+		{
+			"version": "0.109.2",
+			"date": "2026-10-14",
+			"highlights": [
+				"Ground Comms web app: the room is no longer visible in the public page. The team enters an access code from the operator instead of a room name; a wrong code does nothing.",
+				"Ground Comms web app now looks exactly like the Android app: same globe backdrop, header, fields, controls and settings. The operator audio is played, and other streamers show as thumbnails.",
+				"On an Android phone the web app offers the native Ground Comms app (newest APK, one tap to download) under the name form.",
+				"No change to the Flight Monitor itself in this release."
+			]
+		},
+		{
+			"version": "0.109.1",
+			"date": "2026-10-14",
+			"highlights": [
+				"Ground Comms is now also a web app, for iPhones and any phone with a browser: open https://airborne-robotics.github.io/ground-comms-releases/ in Safari, add it to the home screen, type your name and join. Same full-screen self-view, mute and camera controls as the Android app.",
+				"The web app keeps the phone screen awake during the call (iOS ends a web call when the phone locks) and follows the operator controls (camera off, removal) like the Android app.",
+				"No change to the Flight Monitor itself in this release."
+			]
+		},
+		{
+			"version": "0.109.0",
+			"date": "2026-10-14",
+			"highlights": [
+				"New Bridge API panel for developers: every request of the Videosoft Bridge API (status, snapshots, stream control, PTZ, presets, recording download) can be sent from the dashboard and the answer read in place, as a JSON tree, an image or a file to save.",
+				"Parameters and shared variables (machine id, stream id, preset names, time window) are editable before sending; the machine id follows the selected gateway. Calls that move the camera ask before they go.",
+				"The panel appears under the \"Bridge API\" chip once developer mode is unlocked. All calls go through the app with its own Bridge credentials, so nothing needs to be configured.",
+				"Admin: the Active control and Developer mode sections are always shown and explain themselves when a passphrase is not set up, instead of disappearing. The dev server now uses the passphrase \"dev\" unless one is configured.",
+				"Developers on Windows: \"npm run dev\" starts again on current Node versions."
+			]
+		},
+		{
+			"version": "0.108.1",
+			"date": "2026-10-13",
+			"highlights": [
+				"Fixed the Link Tester fps and resolution chart being empty in the installed app: the stream measurement now runs in a form that ships correctly, so the chart fills as soon as a stream is live."
+			]
+		},
+		{
+			"version": "0.108.0",
+			"date": "2026-10-13",
+			"highlights": [
+				"Video is no longer slowed by the Link Tester: measuring the stream (frames per second, resolution, bitrate) now runs completely off the video path, so opening the tester no longer adds stutter to the feed.",
+				"New Frame health overlay (per stream, in the overlay settings): shows the real painted frame rate of the feed, so you can tell at a glance whether frames are being dropped on screen.",
+				"The Link Tester keeps reading the frame rate for the whole session instead of stopping after a few seconds.",
+				"Resolution is now shown the same way everywhere in the Link Tester (width x height), including the chart axis."
+			]
+		},
+		{
+			"version": "0.107.4",
+			"date": "2026-10-08",
+			"highlights": [
+				"Ground Comms: the no-microphone notice is now a subtle red tint on the audio settings button (with a tooltip) instead of a banner over the call, so you keep the full video view while still seeing that you cannot talk."
+			]
+		},
+		{
+			"version": "0.107.3",
+			"date": "2026-10-08",
+			"highlights": [
+				"Ground Comms: a station with no microphone (or with the mic blocked) now joins the call in listen-only mode instead of showing a devices error, so you can still hear the ground team. A clear note shows you cannot talk until a microphone is available."
+			]
+		},
+		{
+			"version": "0.107.2",
+			"date": "2026-10-08",
+			"highlights": [
+				"The network diagram now only animates the Link Tester connection when the test box is actually reachable, so a configured but offline link no longer looks live.",
+				"That connection is also labelled by how it is reached (WireGuard, Local Wi-Fi, or Direct), with an offline marker when it is set up but not answering."
+			]
+		},
+		{
+			"version": "0.107.1",
+			"date": "2026-10-08",
+			"highlights": [
+				"The Link Tester now shows which gateway it is connected to (with the Verified tick) in its title bar, so you can see it at a glance and even while the panel is collapsed."
+			]
+		},
+		{
+			"version": "0.107.0",
+			"date": "2026-10-08",
+			"highlights": [
+				"The Link Tester (developer tool) no longer appears on the simulator, where there is no real uplink to test.",
+				"The Link Tester header now shows which gateway its test box belongs to, with a Verified tick when that matches the aircraft you are flying, and a clear warning if it does not, so you never degrade the wrong aircraft by mistake."
+			]
+		},
+		{
+			"version": "0.106.0",
+			"date": "2026-10-08",
+			"highlights": [
+				"You can now go Active (take control of the aircraft) from Admin, System, without first connecting to a source. The same unlock as the header Observer / Active control, with an option to keep the station Active after a restart.",
+				"Developer mode (the Link Tester) now uses its own separate password, independent of the one that unlocks Active control, so the two can be managed and rotated separately.",
+				"The unlock passwords are no longer built into the code; they are supplied per install, and an unconfigured unlock is simply unavailable.",
+				"The in-app manual has new sections for Fly here and the Link Tester, and an updated Ground Comms section (connect, roster, moderation, and the call that follows you across pages)."
+			]
+		},
+		{
+			"version": "0.105.1",
+			"date": "2026-10-08",
+			"highlights": [
+				"Internal: moved the project to the Airborne Robotics organisation. No user-facing changes."
+			]
+		},
+		{
+			"version": "0.105.0",
+			"date": "2026-10-08",
+			"highlights": [
+				"New Link Tester panel (developer tool): degrade the link to the aircraft on purpose (packet loss, latency, bandwidth cap, flaky, total drop) and watch live how the Videosoft video copes, then recovers.",
+				"Video quality readout: see the resolution, frames per second and bitrate of each stream, so you can watch Videosoft drop quality as the link gets worse and restore it when it recovers.",
+				"Live charts for bandwidth, latency and frame rate with a stepped resolution line, smooth scrolling, pan and zoom, and markers for stream on/off and quality changes.",
+				"Shows the real bandwidth the gateway is sending to the Videosoft cloud, alongside what this ground station is actually receiving per stream.",
+				"Results table records each test as before, during and after averages, with an editable recovery window.",
+				"Reach the test box over either WireGuard or the local Wi-Fi, with guidance on which address to use."
+			]
+		},
+		{
+			"version": "0.104.0",
+			"date": "2026-10-06",
+			"highlights": [
+				"Comms: long-press or right-click a name in the call to remove that person from the call or turn their camera off, for clearing a stuck or unwanted participant.",
+				"Comms: people in the call who are streaming video now show a small camera icon instead of a dot, so you can see at a glance who is on camera.",
+				"Comms: the floating call bubble now shows how many people are already on the call before you join, and lets you moderate from there too.",
+				"Comms: joining as Active now correctly shows you as Flight Monitor (it previously could join as an observer before the station finished loading its mode).",
+				"Comms: closing the app while in a call now leaves the room cleanly, so stale ghost participants no longer linger.",
+				"The call panel is now titled Comms."
+			]
+		},
+		{
+			"version": "0.103.1",
+			"date": "2026-10-04",
+			"highlights": [
+				"Ground Comms reliability: if the shared call room ever has to be recreated, it comes back with the same open join settings so the ground team can keep joining without interruption."
+			]
+		},
+		{
+			"version": "0.103.0",
+			"date": "2026-10-02",
+			"highlights": [
+				"Fly here now has a two-step placement: drop the target, then set which way the drone should face by clicking anywhere on the map (the drone will end up facing the point you click).",
+				"The fly-here target shows as a drone-shaped marker pointing the chosen way, and stays on screen until the aircraft has arrived and finished turning to that heading, then fades out.",
+				"Simpler fly-here confirmation: it shows the distance and target altitude, has a red Go button, and Enter confirms.",
+				"The on-screen camera pad and zoom buttons are now clickable with the mouse, and the keyboard shortcuts are grouped into Flight and Camera with the camera shortcuts always shown.",
+				"The drone info box (speed, altitude, battery) now remembers whether you had it shown or hidden.",
+				"The joystick sticks now fit the Control panel at any width."
+			]
+		},
+		{
+			"version": "0.102.0",
+			"date": "2026-10-02",
+			"highlights": [
+				"Geofence altitude: dragging the floor and ceiling handles is now smooth, and the strip fills properly so the band no longer leaves empty space near the top.",
+				"The geofence altitude range now goes up to 200m, and the floor and ceiling handles stay fully visible even at the very top or bottom.",
+				"New large cursor option for big screens: an enlarged, high-contrast cursor that is easier to spot, turned on automatically on large displays or from a header toggle."
+			]
+		},
+		{
+			"version": "0.101.0",
+			"date": "2026-10-01",
+			"highlights": [
+				"Ground Comms calls now stay connected as you move between the Dashboard, Admin and Source pages: the audio keeps flowing and the video returns when you reopen the dashboard.",
+				"A floating Ground Comms button appears off the dashboard (bottom right) so you can join or leave a call from any page, even on the Source screen before an aircraft is connected (handy for troubleshooting).",
+				"The floating call expands into a compact card with the live video (when someone is sharing) or a short list of who is on the call, plus microphone, speaker and orientation settings that match the Comms panel.",
+				"On the dashboard, when a call is live but the Comms panel is collapsed, its header button turns green and gently pulses so you notice the call is still running."
+			]
+		},
+		{
+			"version": "0.100.1",
+			"date": "2026-09-30",
+			"highlights": [
+				"AIR4 Rugged (MT11): camera pitch (up/down) is back, now on the rewired channel 6. The camera D-pad now controls pitch, yaw and zoom."
+			]
+		},
+		{
+			"version": "0.100.0",
+			"date": "2026-09-30",
+			"highlights": [
+				"You can now start and stop a mission on a real drone (not just the simulator): the Control panel shows Start (AUTO) and Stop (LOITER) once the drone reports an onboard mission.",
+				"Graphs panel: the chart size (small/medium/large) is now saved with each layout, so switching layouts restores the size you set.",
+				"Geofence altitude: the scale now adapts to your limits, so setting a low ceiling no longer leaves a big empty box, and the active fence shape shows faintly behind the altitude control as a preview.",
+				"Control panel: dragging it taller now fills the space through the Channels section instead of leaving it looking empty.",
+				"Activating control: clicking Observer now puts the cursor straight in the passphrase field so you can type right away."
+			]
+		},
+		{
+			"version": "0.99.0",
+			"date": "2026-09-30",
+			"highlights": [
+				"Panels hidden behind others are now easy to spot: when a panel is partly or fully covered (for example behind the video), a faint outline traces just the hidden part, so you always know it is there.",
+				"The outline is deliberately subtle (a soft glow, not a hard border) and only marks the covered area, and it lines up correctly with the video edge."
+			]
+		},
+		{
+			"version": "0.98.1",
+			"date": "2026-09-30",
+			"highlights": [
+				"Fixed saving dashboard layouts while the Ground Comms panel is open: the layout now saves correctly instead of silently doing nothing.",
+				"If a layout save ever fails, the layout button now clearly shows \"Save failed\" instead of looking like it worked."
+			]
+		},
+		{
+			"version": "0.98.0",
+			"date": "2026-09-30",
+			"highlights": [
+				"Camera gimbal control is back on the AIR4 Rugged (MT11): the D-pad now yaws (left/right) and zooms (in/out) the camera. It runs on safe channels that can never interfere with arming or flight control.",
+				"The camera now only sends while you actually hold a control and goes quiet the instant you let go, so it never competes with the flight sticks.",
+				"Camera PITCH (up/down) stays off for now on the Rugged until the gimbal is rewired to a safe channel; yaw and zoom are fully working. The AIR4 Light camera is unchanged.",
+				"You can watch all of this live in the new Channels monitor while you operate, and channel 11 (the motor interlock) is guaranteed untouched."
+			]
+		},
+		{
+			"version": "0.97.0",
+			"date": "2026-09-28",
+			"highlights": [
+				"New live channel monitor in the Control panel: a collapsed \"Channels\" section shows the aircraft's own RC channels as moving bars, so you can see exactly how each channel responds while you operate. Channel 11 (the motor interlock) is clearly marked so you can watch that it never moves.",
+				"The monitor reads straight from the drone and only asks for the channel data while the section is open, so it does not add to the radio link the rest of the time.",
+				"This is a view-only tool: it never sends any control, it only shows what the flight controller reports."
+			]
+		},
+		{
+			"version": "0.96.0",
+			"date": "2026-09-28",
+			"highlights": [
+				"Flight safety: the ground station can no longer touch the motor interlock (RC channel 11) under any circumstances, so a camera command can never interfere with arming or shut the aircraft down in flight.",
+				"Fixed the joystick going dead after using the camera: camera pitch, yaw and zoom are turned off for now, so manual flight control always works. Zoom will return once it can share the link with flight control safely.",
+				"Ground Comms now shows a live list of who is connected in the top right of the video. People are green while connected; if someone drops they turn grey and stay for 30 seconds before disappearing, so a brief reconnection no longer makes them vanish.",
+				"Reworked the Source screen start-up: things now appear in a sensible order (title, then the systems terminal which fills in straight away, then the aircraft cards), with the globe loading alongside instead of leaving the screen frozen. The screen also opens at your chosen size right away instead of resizing a moment later.",
+				"Header buttons on a single row now spread out evenly instead of bunching to the right."
+			]
+		},
+		{
+			"version": "0.95.3",
+			"date": "2026-09-27",
+			"highlights": [
+				"Reworked the header so it lays out cleanly at any window size. On narrow or half-width screens it now stacks into two tidy rows (name and navigation on top, panel buttons and the status pill below) instead of the controls piling on top of each other.",
+				"Clearer panel icons: Telemetry is now a data table, Graphs is a line chart, and Layout is a set of dashboard tiles, so each panel is easier to recognise at a glance.",
+				"Tidied the status pill: it shows the aircraft name without the small icon in front of it."
+			]
+		},
+		{
+			"version": "0.95.2",
+			"date": "2026-09-27",
+			"highlights": [
+				"Fixed the dark and street maps, which had started showing \"API key required\" on every tile after the map provider (CARTO) changed their terms. The maps look as they did before, with no setup needed.",
+				"If the map ever cannot reach CARTO, it now falls back to a plain grey basemap instead of breaking, so you always have a usable map.",
+				"Further header tidy-up on narrow windows: the status pill and panel buttons no longer take up an unnecessary extra row."
+			]
+		},
+		{
+			"version": "0.95.1",
+			"date": "2026-09-26",
+			"highlights": [
+				"Fixed the header on narrow or half-width windows: the status pill and panel buttons no longer overlap the navigation, so Source, Dashboard and Admin stay reachable. Things now stack neatly onto separate rows instead of piling on top of each other.",
+				"Clearer Admin layout for Videosoft: the Bridge settings are now grouped into Bridge service (restart) and Dashboard connection, with the Bridge setup file in its own section, so it is obvious what each part is for."
+			]
+		},
+		{
+			"version": "0.95.0",
+			"date": "2026-09-26",
+			"highlights": [
+				"New \"Restart video bridge\" button for when the app has video but no telemetry, or cannot connect to the aircraft. It restarts the Videosoft Bridge service in one click, no Windows admin needed.",
+				"The button appears right where the app already advises restarting the bridge: the connection error on the aircraft picker and the Videosoft section in Admin. It asks for a quick confirm first, since a restart briefly drops all video.",
+				"Available to both Active and Observer stations, so a view-only operator can recover a stuck link without leaving the app. Shown on Windows ground stations only."
+			]
+		},
+		{
+			"version": "0.94.0",
+			"date": "2026-09-26",
+			"highlights": [
+				"New Ground Comms panel: a dedicated voice and video link to the ground team. Talk and listen like a normal meeting room, and see the video of whoever on the ground turns their camera on.",
+				"The panel shows only the people who are actually sharing video, so you are not cluttered with blank tiles. If two share at once it splits the view until one turns theirs off.",
+				"Before connecting you can see who is already on the call, and the headset button turns green when someone is there, red when the room is empty.",
+				"Pick your microphone and speaker from the panel, switch the video between portrait and landscape, and stay connected for audio even when the panel is collapsed.",
+				"Refreshed panel icons for clearer meaning at a glance: a controller for Control, a data readout for Telemetry, and waypoint pins for Mission. Mission waypoints now show on the map as pins whose tip marks the exact point."
+			]
+		},
+		{
+			"version": "0.93.0",
+			"date": "2026-09-26",
+			"highlights": [
+				"New Active / Observer modes: stations now open in Observer (view-only) by default. Enter the staff passphrase to go Active and take control of the aircraft.",
+				"Real, server-enforced control: on a live gateway an Observer cannot command the drone, even by other means. Two people can watch the same aircraft while only the Active station flies it.",
+				"Observer stations on a gateway hide the Control panel, show the geofence as read-only, and ignore right-click \"fly here\". The simulator has no restrictions, so training is unaffected.",
+				"Optionally keep a station Active across restarts with \"Keep this station Active\", so a dedicated control station reopens ready to fly. Step down any time to return to Observer.",
+				"Calmer header: the panel buttons now share one grouped outline, the Active / Observer state lives inside the status pill, and the pill matches the buttons for a cleaner, more consistent look."
+			]
+		},
+		{
 			"version": "0.92.0",
 			"date": "2026-09-25",
 			"highlights": [
