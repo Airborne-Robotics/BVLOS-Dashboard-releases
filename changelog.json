@@ -2,6 +2,18 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.165.0",
+			"date": "2026-12-10",
+			"highlights": [
+				"Station feed: with a station feed address set on each station (the STATION_FEED_URL environment variable, a message broker), only the Active station talks to the aircraft and hands its telemetry on to the Observer stations. Two stations on the same aircraft no longer take the telemetry from each other. Without an address nothing changes.",
+				"Station feed: the mission the Active station reads reaches the Observer stations by itself, also one that starts later. Reading the mission on an Observer station gives that one and asks the aircraft nothing.",
+				"Connection: a new stop on the map, Other stations, under Mission Planner. An Observer station sees that its telemetry comes from the Active one, that no station is Active, or that the feed cannot be reached. An Active station sees that it is sharing.",
+				"Observer station: Mission Planner connected through it only listens, and nothing it sends is passed on to the aircraft.",
+				"Connection: when the onboard computer does not answer at the address in use and does at its other one, the map says so and switches with one button (Use this network, Use the VPN).",
+				"A UDP source can be marked as a simulator, and the Connect page then lists it under Simulator. Link status: a retry keeps the failure shown until it succeeds, and the route on this network gives up after 20 seconds."
+			]
+		},
+		{
 			"version": "0.164.0",
 			"date": "2026-12-10",
 			"highlights": [
