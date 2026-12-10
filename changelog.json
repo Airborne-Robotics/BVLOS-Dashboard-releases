@@ -2,6 +2,16 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.158.0",
+			"date": "2026-12-10",
+			"highlights": [
+				"Header: the mobile link is now named by the technology its modem reports: 4G LTE, 5G NSA, 5G SA, 3G or 2G, and Cellular when the modem does not say. Only what the modem reports is named, nothing is guessed.",
+				"Its tooltip says what the name stands for (for example 5G NSA: 5G New Radio, non-standalone) and quotes the words of the modem, so the name can be checked against them.",
+				"The link is called cellular everywhere else it is named: the Aircraft link dialog (Use cellular), Connection, Setup, the Link Tester and the manual.",
+				"Connection: the Link out stop shows the access technology the modem reports as its own fact."
+			]
+		},
+		{
 			"version": "0.157.0",
 			"date": "2026-12-10",
 			"highlights": [
