@@ -2,6 +2,16 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.160.0",
+			"date": "2026-12-10",
+			"highlights": [
+				"Ground Comms: someone who joins the call from the web page on a computer can share their screen. It appears in the Streams list as their name followed by (screen), beside the aircraft's cameras, and opens in a video panel that you move, resize and show full screen like any other.",
+				"A watched screen closes when the share ends and reopens in the same place the next time that person shares, until you untick it. The roster shows a camera icon for a shared screen, and turning off video for a person stops their share too.",
+				"A MAVLink source over UDP now has a video panel: the synthetic world, drawn from its telemetry (position, height, heading, attitude), to give a sense of movement and altitude where there is no camera.",
+				"Ground Comms web page: a computer with no camera or no microphone can join the call with what it has."
+			]
+		},
+		{
 			"version": "0.159.0",
 			"date": "2026-12-10",
 			"highlights": [
