@@ -2,6 +2,16 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.161.0",
+			"date": "2026-12-10",
+			"highlights": [
+				"Streams has a fixed Shared screen row. Tick it and the app joins Ground Comms; while on the call, every screen someone shares opens its video panel by itself, in the place it had the last time. Untick the row to keep shared screens closed. Its dot is green while someone is sharing.",
+				"The video panel of a shared screen has the overlay settings and turbine detection, like any other video.",
+				"Ground Comms web page: the dialog to pick what to share opens on Window, and a Crop button beside \"Sharing your screen\" lets the person sharing mark the part of the picture that is sent (Chrome and Edge). The area can be changed or removed without ending the share.",
+				"Solar: with the plan hidden on the map, Edit looked on while clicks on the map added nothing. Turning Edit on now shows the plan, and hiding the plan ends Edit."
+			]
+		},
+		{
 			"version": "0.160.0",
 			"date": "2026-12-10",
 			"highlights": [
