@@ -2,6 +2,23 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.163.0",
+			"date": "2026-12-10",
+			"highlights": [
+				"Solar probes: Pick automatically now numbers the probes in the order to fly them. Probe01 is the one nearest the start of the route, and the rest follow the shortest way through them, with no crossing the field and back.",
+				"The panels picked are the same as before (the four corners and a strip end near the middle); only their order changed. Press Pick automatically again to renumber the probes of a plan that already has them."
+			]
+		},
+		{
+			"version": "0.162.0",
+			"date": "2026-12-10",
+			"highlights": [
+				"Solar probes: the pictures without data (the plain ones, full size and small) now show the aircraft at the point to hover at and its dashed line to the panel, as the full picture does.",
+				"Solar probes: the first-person view of each probe is taken 30% closer, so the panel reads larger.",
+				"Layout panel: the Snap to grid switch is gone. Panels always line up on the grid as you move and resize them."
+			]
+		},
+		{
 			"version": "0.161.0",
 			"date": "2026-12-10",
 			"highlights": [
