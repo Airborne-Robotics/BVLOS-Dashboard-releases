@@ -2,6 +2,17 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.159.0",
+			"date": "2026-12-10",
+			"highlights": [
+				"A MAVLink source over UDP can be added to the station (Admin, System, Setup): a program that sends MAVLink, such as an external simulator, on this computer or on another one. It is chosen on the Connect page like an aircraft, and commands and Mission Planner reach it through the app.",
+				"Setup shows where the program has to send (address and port), and has a Test that listens once and says what arrives, from where, and what to look at when nothing does.",
+				"Connect page: the card of a UDP source has a green light and reads Live while its MAVLink is arriving, before it is chosen.",
+				"Connection (Admin, System) draws a UDP source as its own short path: the source, this app and Mission Planner.",
+				"Console panel (developer mode): shown for a UDP source too, with the text messages of the autopilot, where it says why it refused a command. Both of its lists now read as a terminal: the newest line at the bottom, followed unless you scroll up to read."
+			]
+		},
+		{
 			"version": "0.158.0",
 			"date": "2026-12-10",
 			"highlights": [
