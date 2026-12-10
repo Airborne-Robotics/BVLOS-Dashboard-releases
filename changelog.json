@@ -2,6 +2,16 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.164.0",
+			"date": "2026-12-10",
+			"highlights": [
+				"Connection: the map of a UDP source is as tall as its one row, with no empty band below. A source on another computer has a place of its own, the same size as this computer, with the address it sends to half way between the two.",
+				"Connection: This app no longer carries the Start simulator and Turn on local video buttons. The simulator is chosen on the Connect page, and its video comes with it.",
+				"Connection: the Mission Planner name no longer touches the edge of its frame.",
+				"UDP source on another computer: the example address shown in the field and in the error message is now 10.147.20.229."
+			]
+		},
+		{
 			"version": "0.163.0",
 			"date": "2026-12-10",
 			"highlights": [
