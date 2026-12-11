@@ -2,6 +2,18 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.170.0",
+			"date": "2026-12-11",
+			"highlights": [
+				"Station feed: one Active station for an aircraft. Going Active on an aircraft that another station holds takes it from that station: the passphrase dialog says whose it is first (\"Take control\"), and the Connect page asks before an Active station connects to it.",
+				"The station that was relieved steps down to Observer by itself, lets go of its controls and says which station took the aircraft. It can take it back the same way. A station that comes back Active after a restart never takes an aircraft from the station that holds it.",
+				"Both stations need this version: a station running an older one does not step down by itself, and the dialog says so.",
+				"When the broker of the station feed does not answer (its server is turned off, or this computer has no network), the Connect page and the dashboard say so. The notice goes by itself when the broker answers, and can be closed.",
+				"An Observer station on a real aircraft is shown only what it can use. The mission Start, Stop and Resume, the Orbit, the geofence buttons, the turbine zones Protect and Override, the satcom and cellular switch and Send to simulator are hidden. Building a wind farm, the solar editor and the measurements from the video stay.",
+				"A station that stops being Active in the middle of an orbit, a fly-here or a geofence drawing ends it."
+			]
+		},
+		{
 			"version": "0.169.0",
 			"date": "2026-12-11",
 			"highlights": [
