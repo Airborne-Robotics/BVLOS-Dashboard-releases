@@ -2,6 +2,17 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.171.0",
+			"date": "2026-12-11",
+			"highlights": [
+				"Station feed: Observer stations see the aircraft video through the station feed, without a Videosoft Bridge of their own for it. Each Observer chooses its own streams, including one the Active station does not have open.",
+				"The Active station sends a stream only while an Observer is watching it, and stops a few seconds after the last one closes it. The picture runs at the full frame rate of the gateway profile and starts at the next full frame.",
+				"On the Active station the header shows \"Video to Observers\". A click lists each stream sent, who watches it and its rate, with Stop to hold a stream back (for example on a slow connection) and Send to send it again.",
+				"The video panel of an Observer says when there is no Active station, while it waits for the picture, when the picture stops arriving and when the Active station has stopped the stream.",
+				"All stations need this version: an Observer on this version shows no video from an Active station still on an older one."
+			]
+		},
+		{
 			"version": "0.170.0",
 			"date": "2026-12-11",
 			"highlights": [
