@@ -2,6 +2,15 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.174.0",
+			"date": "2026-12-11",
+			"highlights": [
+				"Video received through the station feed shows its frame rate, bitrate and picture size beside the stream name, measured on the station that shows it.",
+				"A station that does not use its Videosoft Bridge no longer asks it for video or status, even with a sign-in stored.",
+				"\"Copy JSON\" on each layout, for the shared default set, now comes with developer mode."
+			]
+		},
+		{
 			"version": "0.173.0",
 			"date": "2026-12-11",
 			"highlights": [
