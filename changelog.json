@@ -2,6 +2,17 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.167.0",
+			"date": "2026-12-11",
+			"highlights": [
+				"Solar: a plan flown in several parts shows them on the map. Each part has its own colour and a label with its number, flight time, panels, commands and what ended it. The rows under Flights carry the same colours, and pointing at a row makes that part stand out on the map.",
+				"Solar: Save mission writes every part of a split plan in one zip, a folder per part, each with its mission, its companion file and the probe pictures. A plan flown in one flight gives the same zip as before.",
+				"Solar: the panels on the map are drawn straight. Some of them looked slightly skewed.",
+				"Solar panel: when the panel is full the Layout table keeps twelve rows in sight, and the list under Flights shows up to ten parts without scrolling.",
+				"Solar: leaving Edit lets go of the strip that was picked, and the Panels section reads as off while Edit is off."
+			]
+		},
+		{
 			"version": "0.166.0",
 			"date": "2026-12-11",
 			"highlights": [
