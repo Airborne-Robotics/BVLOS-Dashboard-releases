@@ -2,6 +2,16 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.173.0",
+			"date": "2026-12-11",
+			"highlights": [
+				"Each station chooses whether it uses its Videosoft Bridge: \"Use the Videosoft Bridge on this station\" in Admin, Setup. Turning it on needs the Videosoft sign-in.",
+				"With the Bridge off or not installed, nothing of it is shown (Bridge panel, link tester, Bridge checks) and the aircraft are watched through the station feed.",
+				"A station without a Bridge sees on the Connection map whether the aircraft is online at the video cloud, as the Active station sees it.",
+				"The Connect globe of a station without a Bridge places each aircraft at the last position its Active station gave."
+			]
+		},
+		{
 			"version": "0.172.0",
 			"date": "2026-12-11",
 			"highlights": [
