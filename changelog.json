@@ -2,6 +2,15 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.166.0",
+			"date": "2026-12-11",
+			"highlights": [
+				"Observer station: Setup is open to it. It can save the address and logins of the onboard computer and the link terminal, switch between the VPN and this network, run Test and import the aircraft file. Commands to the aircraft stay with the Active station.",
+				"Connection: the stop under Mission Planner is named for what it is from each station. An Observer station sees the Active station, one computer; the Active station sees the Observer stations.",
+				"Connection: on an Observer station the map draws the way its telemetry really takes, from the video cloud through the Active station to this app. The row through the Bridge of this computer carries the video only."
+			]
+		},
+		{
 			"version": "0.165.0",
 			"date": "2026-12-10",
 			"highlights": [
