@@ -2,6 +2,17 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.172.0",
+			"date": "2026-12-11",
+			"highlights": [
+				"An Observer station no longer needs a Videosoft Bridge: telemetry, mission and video come from the Active station through the station feed.",
+				"Setup adds an aircraft \"Through the station feed\", picked from the aircraft heard on it. The first-run setup can skip Videosoft and set up such a station in a few steps.",
+				"The Connect page shows such an aircraft as live while its Active station is there, and the Connection map shows the Bridge as not used, with the path through the Active station.",
+				"A station that only listens asks the aircraft nothing: parameter values are those heard from the aircraft, and it cannot go Active on an aircraft it watches through the feed.",
+				"The mission is read as soon as the aircraft connects, not when the Mission panel is first opened, so Observer stations receive it at once."
+			]
+		},
+		{
 			"version": "0.171.0",
 			"date": "2026-12-11",
 			"highlights": [
