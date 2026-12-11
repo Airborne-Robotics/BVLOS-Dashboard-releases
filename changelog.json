@@ -2,6 +2,17 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.169.0",
+			"date": "2026-12-11",
+			"highlights": [
+				"Station feed: an Observer station knows whether an aircraft has an Active station. On the Connect page the card of each aircraft says \"No Active station\", \"Active station connected\" or \"Active station, no telemetry\".",
+				"Connect page: choosing an aircraft with no Active station no longer waits 30 seconds. The page says so at once, with Go Active (the staff passphrase, after which this station connects to the aircraft itself) and Try again.",
+				"Connect page: when the Active station is connected and receives nothing from the aircraft, the message says so, without proposing a restart of the Bridge of this computer.",
+				"Both stations need this version: a station running an older one does not announce itself, and an Observer station reads it as no Active station.",
+				"Connection: the stop of the other stations has a \"Set up the station feed\" button when no feed is set or it does not answer, and pointing at the Station feed block in Setup lights that stop."
+			]
+		},
+		{
 			"version": "0.168.0",
 			"date": "2026-12-11",
 			"highlights": [
