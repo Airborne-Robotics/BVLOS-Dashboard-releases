@@ -2,6 +2,15 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.168.0",
+			"date": "2026-12-11",
+			"highlights": [
+				"Setup: a new \"Station feed\" block at the bottom of Setup takes the address, login and password of the message broker the stations share. A station is given its feed in the app, with no environment variable to set. The same values go on every station.",
+				"Station feed: Connect asks the broker with what is typed and stores it only when the broker accepts it. A wrong address or password is said there. The feed starts with the new values at once, with no restart of the app.",
+				"Station feed: a stored password shows as dots and is kept when left alone. Remove forgets the feed, and the station talks to its aircraft itself again."
+			]
+		},
+		{
 			"version": "0.167.0",
 			"date": "2026-12-11",
 			"highlights": [
