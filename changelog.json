@@ -2,6 +2,15 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.176.0",
+			"date": "2026-12-12",
+			"highlights": [
+				"A station that is Active now shows it on every screen: a fine scale under the header and down both sides of the view. An Observer has none, and it goes at once when control is lost.",
+				"Changing the station role back to Active and Observer in Admin, Setup asks for the staff passphrase straight away. Closing that window leaves the station Observer.",
+				"The header no longer moves when the station changes between Active and Observer."
+			]
+		},
+		{
 			"version": "0.175.0",
 			"date": "2026-12-12",
 			"highlights": [
