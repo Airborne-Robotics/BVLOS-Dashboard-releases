@@ -2,6 +2,18 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.175.0",
+			"date": "2026-12-12",
+			"highlights": [
+				"Setup starts with what the station is for, Active and Observer or Observer only, and asks only what that needs. The first-run wizard and Admin, Setup share the same drawing and the same parts.",
+				"An Observer only station cannot go Active, with or without the passphrase. Changing the role is asked first, with what stops and what stays, and never takes control away from a station that is Active.",
+				"A UDP source now says what it is, Aircraft or Simulator. A simulator is flown from any station with no passphrase, so check the UDP sources already listed as Simulator: never choose it for a real aircraft.",
+				"Safety: changing the source ends any command still waiting for an answer, each aircraft needs its own verified turbine zones, and a second copy of the app on the same computer connects to no aircraft.",
+				"The Hangar shows the minimum and maximum altitude, and the maximum is 120 m on every aircraft.",
+				"Smoother to use: sections open and close instead of appearing at once, the launch on the Connect page is one continuous move, the Bridge file opens in its own window, and Restart video bridge is red."
+			]
+		},
+		{
 			"version": "0.174.0",
 			"date": "2026-12-11",
 			"highlights": [
