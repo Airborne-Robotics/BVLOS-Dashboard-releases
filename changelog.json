@@ -2,6 +2,13 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.178.2",
+			"date": "2026-12-14",
+			"highlights": [
+				"A maintenance update, with no changes to how the app works."
+			]
+		},
+		{
 			"version": "0.178.1",
 			"date": "2026-12-14",
 			"highlights": [
