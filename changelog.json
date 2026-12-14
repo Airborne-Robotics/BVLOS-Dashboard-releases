@@ -2,6 +2,14 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.178.1",
+			"date": "2026-12-14",
+			"highlights": [
+				"A downloaded update is announced by a notice at the top of the screen, with a Restart button.",
+				"Closing that notice leaves the download button beside the window controls."
+			]
+		},
+		{
 			"version": "0.178.0",
 			"date": "2026-12-14",
 			"highlights": [
