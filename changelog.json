@@ -2,6 +2,15 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.182.0",
+			"date": "2026-12-14",
+			"highlights": [
+				"Solar plans can have panels of different sizes: select a strip and give it its own width and length in Panel model, on the tab with its letter.",
+				"The map, the simulator, the overlap check and the probe pictures use the size of each strip. Plans saved before open as they were.",
+				"Typing a number on the panel drawing or the wind zone drawing no longer switches the layout."
+			]
+		},
+		{
 			"version": "0.181.0",
 			"date": "2026-12-14",
 			"highlights": [
