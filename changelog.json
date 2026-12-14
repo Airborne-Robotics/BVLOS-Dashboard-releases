@@ -2,6 +2,15 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.181.0",
+			"date": "2026-12-14",
+			"highlights": [
+				"An Unreal simulator connected over UDP can show its own picture in the video panel, sent with Pixel Streaming. Type its server in the new Video address field of the source.",
+				"The picture is watch only: nothing from the mouse, keyboard or a gamepad is sent to the simulator. If it stops, the panel says so and keeps trying.",
+				"Turbine detection works on it as on the other videos, and the video address travels with the source when you export and import."
+			]
+		},
+		{
 			"version": "0.180.0",
 			"date": "2026-12-14",
 			"highlights": [
