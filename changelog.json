@@ -2,6 +2,14 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.178.3",
+			"date": "2026-12-14",
+			"highlights": [
+				"A station that follows the aircraft through the Active station no longer shows \"Read from aircraft\": the Mission panel says where the mission comes from.",
+				"The mark of an open panel is now a red line under its button."
+			]
+		},
+		{
 			"version": "0.178.2",
 			"date": "2026-12-14",
 			"highlights": [
