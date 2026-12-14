@@ -2,6 +2,17 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.178.0",
+			"date": "2026-12-14",
+			"highlights": [
+				"One control fits the app to any screen: \"Aa\" next to the window buttons, or Ctrl + and Ctrl -. It is remembered for each screen and replaces Interface size and the layout Scale.",
+				"A bigger 100%, and the new value shows for a moment when you change it.",
+				"A larger aircraft, link and control box in the header, and more room between the panel buttons.",
+				"Control active and Link lost are marked with a red line, and the remaining warnings look like all the others.",
+				"The Connection diagram shows with arrow heads which way the data goes."
+			]
+		},
+		{
 			"version": "0.177.0",
 			"date": "2026-12-14",
 			"highlights": [
