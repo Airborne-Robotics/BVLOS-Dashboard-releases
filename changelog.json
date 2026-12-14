@@ -2,6 +2,18 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.177.0",
+			"date": "2026-12-14",
+			"highlights": [
+				"A rebuilt panel grid: panels and videos sit on whole cells, each video keeps its own place, and the desktop window has a minimum size of 1024x600.",
+				"One look and one component for every button, switch, tab and list, with clearer Streams, Geofence, Layout and joystick setup screens.",
+				"The panel buttons can stand down the left side or in the header, chosen in Admin, Display.",
+				"Floating warnings and confirmations all look alike and appear in one place at the top of the map.",
+				"A smaller installer: detection models download when first needed and stay across updates.",
+				"Ending Active now always ends everything that was granted, whatever its date."
+			]
+		},
+		{
 			"version": "0.176.0",
 			"date": "2026-12-12",
 			"highlights": [
