@@ -2,6 +2,17 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.180.0",
+			"date": "2026-12-14",
+			"highlights": [
+				"A wind farm is now only a map until you switch its turbine zones On. Arm, takeoff and the rest are no longer locked. The switch works with the aircraft disarmed.",
+				"If your aircraft still holds zones from an earlier version, switch them On and then Off to remove them.",
+				"Actions that need something first (control, an aircraft link, data to act on) now wait for it, and an Observer can no longer turn the geofence off.",
+				"A fence the aircraft still holds can be removed once nothing is left to upload.",
+				"Tables end at their last row, and starting a new wind farm asks before it replaces the loaded one."
+			]
+		},
+		{
 			"version": "0.179.0",
 			"date": "2026-12-14",
 			"highlights": [
