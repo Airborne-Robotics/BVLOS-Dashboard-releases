@@ -2,6 +2,16 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.184.0",
+			"date": "2026-12-15",
+			"highlights": [
+				"The Solar inspection panel is regrouped into fewer sections: a header with the plan name, then Settings, Site image, Layout, Mission file and Probes.",
+				"The Edit plan bar and the Panels fields now sit in Layout, next to the table they act on.",
+				"Panel model moved into Settings, beside Geometry, Speed and heading and Capture.",
+				"Nothing was removed: every control and value is still there, only moved."
+			]
+		},
+		{
 			"version": "0.183.0",
 			"date": "2026-12-15",
 			"highlights": [
