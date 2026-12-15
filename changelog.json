@@ -2,6 +2,17 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.185.0",
+			"date": "2026-12-15",
+			"highlights": [
+				"Upload a mission to the aircraft from the Mission panel: from the Solar plan, a .waypoints file or a saved mission. It is read back and compared, and it is never started for you.",
+				"A real aircraft takes an upload or a clear only from the Active station, on the ground and disarmed, after a second press that shows what it replaces.",
+				"Generate mission in the Solar panel shows the plan mission in the Mission panel and on the map without sending it. Open file and Saved mission do the same for other missions.",
+				"The simulator now accepts a mission upload and a clear over the link, so tests behave like the real aircraft.",
+				"Send to simulator shows the Mission panel and highlights where the mission went."
+			]
+		},
+		{
 			"version": "0.184.0",
 			"date": "2026-12-15",
 			"highlights": [
