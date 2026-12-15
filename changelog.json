@@ -2,6 +2,14 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.185.1",
+			"date": "2026-12-15",
+			"highlights": [
+				"The mission companion file no longer carries the fitScale switch: the onboard computer always fits the scale together with the shift and the turn.",
+				"Probes work the same on a plan drawn over a site image as on the map."
+			]
+		},
+		{
 			"version": "0.185.0",
 			"date": "2026-12-15",
 			"highlights": [
