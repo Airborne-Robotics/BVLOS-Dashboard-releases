@@ -2,6 +2,16 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.186.0",
+			"date": "2026-12-15",
+			"highlights": [
+				"Map zoom is smoother: the satellite imagery no longer goes black while zooming or panning fast, it shows a coarser picture until the sharp one arrives.",
+				"Turbine rings grow with the zoom instead of jumping at the end, and the orbit circle is lighter to draw.",
+				"The lit solar panel keeps its place during a zoom, with a glow that no longer lags behind.",
+				"Zooming in can take two levels in one smooth step, and the mouse wheel zooms faster."
+			]
+		},
+		{
 			"version": "0.185.1",
 			"date": "2026-12-15",
 			"highlights": [
