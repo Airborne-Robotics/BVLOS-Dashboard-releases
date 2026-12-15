@@ -2,6 +2,16 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.183.0",
+			"date": "2026-12-15",
+			"highlights": [
+				"Solar: a site image (a PNG or SVG drawing) can be laid under the plan on the map. Align it by dragging it, turning it with the curved arrow and sizing it from any corner, or scale it from two points a known distance apart.",
+				"Aligning moves the picture only, or the picture and the plan together, by choice. Opacity changes live, and an Edges option shows the drawing as one pixel lines to line it up with the map.",
+				"The picture is saved with the plan file and kept on the station, even before any row is drawn.",
+				"Loading a picture goes straight into Align; Enter or Esc leaves it. Plan editing is blocked while aligning, so a click cannot add a point by accident."
+			]
+		},
+		{
 			"version": "0.182.0",
 			"date": "2026-12-14",
 			"highlights": [
