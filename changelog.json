@@ -2,6 +2,17 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.188.0",
+			"date": "2026-12-16",
+			"highlights": [
+				"AI pilot (simulator only, developer mode): type or speak an instruction and a language model flies the simulator through safe, high-level commands, with a live terminal and a cost counter",
+				"The pilot looks at the map and the camera picture, aims the camera at a spot, sets the camera pitch and flies to points it picks on the map",
+				"Its destination and look-at point show on the map with a quiet target mark and a sight line, and are released when the instruction ends",
+				"Pick the model from a drop-down in the terminal header, which also shows what the pilot is waiting on",
+				"Conversation caching cuts the cost of an instruction to a few cents"
+			]
+		},
+		{
 			"version": "0.187.0",
 			"date": "2026-12-16",
 			"highlights": [
