@@ -2,6 +2,18 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.187.0",
+			"date": "2026-12-16",
+			"highlights": [
+				"Solar altitude grid: draw a grid of panel heights over the site, with rotation, align on the map and a smooth envelope.",
+				"Overview map picture for probes, Preview mission also sends the plan to the simulator, and Sim control says why a button is off.",
+				"Mission file card reorganised, with one flight time everywhere and a distinct estimate block.",
+				"Delay in Show on map, with a thin-line symbol per command kind on the map and in the legend.",
+				"The same vertical spacing in every panel and page, and a lower header.",
+				"Simulator video: a separate port for the video address (8080 by default), and the client now matches Unreal 5.4."
+			]
+		},
+		{
 			"version": "0.186.0",
 			"date": "2026-12-15",
 			"highlights": [
