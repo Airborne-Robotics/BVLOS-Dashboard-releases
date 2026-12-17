@@ -2,6 +2,14 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.188.1",
+			"date": "2026-12-17",
+			"highlights": [
+				"The header stays on one row whenever its parts fit, at any screen zoom: it goes to two rows only when they do not.",
+				"The station status in the header stands clear of the name: in the middle of the window, or of the room between the name and the navigation."
+			]
+		},
+		{
 			"version": "0.188.0",
 			"date": "2026-12-16",
 			"highlights": [
