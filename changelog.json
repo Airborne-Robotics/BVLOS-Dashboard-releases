@@ -2,6 +2,17 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.190.0",
+			"date": "2026-12-17",
+			"highlights": [
+				"The AI pilot can plan a mission: it appears as a draft on the map and in the waypoint list, and Approve sends it to the simulator at once.",
+				"Mission drafts can carry photos, video start and stop, look-at points, holds, headings, camera tilt and limited jumps.",
+				"New tools for the AI and MCP: find a place by name and move the simulator there. A right-click on the map offers Move simulator here.",
+				"Stop AI holds the aircraft and Resume AI lets an outside AI fly again; panel controls that do not apply are off while it flies.",
+				"Clear on the simulator leaves an empty mission, return to launch keeps its height on the way home, and the map search list is no longer cut off."
+			]
+		},
+		{
 			"version": "0.189.0",
 			"date": "2026-12-17",
 			"highlights": [
