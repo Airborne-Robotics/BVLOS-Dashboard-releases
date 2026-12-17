@@ -2,6 +2,17 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.191.0",
+			"date": "2026-12-17",
+			"highlights": [
+				"New whiteboard on the map: mark points, circles, lines or freehand strokes for the AI to read, and the AI can draw its own marks and ask you to pick between places. The AI and MCP clients can turn it on and off.",
+				"The Fly here card is redesigned: one compact column, the altitude shows its unit, and Enter in the altitude field sends Go.",
+				"Move simulator here now takes an altitude, and the simulator keeps its place after a mission is cleared and the server restarts.",
+				"The receive port of a UDP source can be edited (the default is the next free one), and the address and port fields are grouped for the program and the video.",
+				"AI mission drafts take up to 1000 points, the AI can look at any spot in the map picture it was given, and the AI panel no longer has a microphone."
+			]
+		},
+		{
 			"version": "0.190.0",
 			"date": "2026-12-17",
 			"highlights": [
