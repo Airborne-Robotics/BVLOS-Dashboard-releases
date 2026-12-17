@@ -2,6 +2,17 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.189.0",
+			"date": "2026-12-17",
+			"highlights": [
+				"An outside AI (Claude Desktop, Claude Code) can fly the simulator through the same tools as the AI pilot: Admin, Access, MCP connection makes the token and copies the client settings.",
+				"The outside AI only works while the AI pilot panel is open, the token expires after 30 days, wrong tokens lock it for a minute, and Stop holds the aircraft until you let it continue.",
+				"While the AI pilot flies, the map goes back to follow mode and no closer than zoom 17, and its destination mark points along the way it travels.",
+				"The AI pilot panel can be made much narrower: its top controls wrap onto a second row instead of being squeezed.",
+				"Joystick and keyboard control now work right after going Active, without reloading; a stick frame the server drops is logged and the Control panel says why."
+			]
+		},
+		{
 			"version": "0.188.1",
 			"date": "2026-12-17",
 			"highlights": [
