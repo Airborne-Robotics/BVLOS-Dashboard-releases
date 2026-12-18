@@ -2,6 +2,18 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.193.0",
+			"date": "2026-12-18",
+			"highlights": [
+				"A solar plan can have a Home, the first row of the Layout table: Set on map and click the map, or drag the house while editing the plan. The mission starts and ends over it and goes round the panels, never over them, at a height you can set in that row.",
+				"The map shows one house for home: hollow while it is only planned, solid once the aircraft has that home. While they differ, a small ring marks the aircraft's home as it is now. The mission moves the aircraft's home to the planned one when it starts.",
+				"Solar inspections over MCP: an external AI can read and edit the station solar plan (points, strips, settings, site image, altitude grid, overview, probes and home) and send it to the simulator. These tools fly nothing.",
+				"The station solar plan keeps a history, and the Solar panel follows changes made from elsewhere.",
+				"The house on the map follows a home that is moved in flight, Dist from Home counts from the aircraft home, and the simulator runs a mission DO_SET_HOME.",
+				"The aircraft diagram hub and nose are centred on the arms."
+			]
+		},
+		{
 			"version": "0.192.0",
 			"date": "2026-12-17",
 			"highlights": [
