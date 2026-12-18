@@ -2,6 +2,18 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.194.0",
+			"date": "2026-12-18",
+			"highlights": [
+				"The AI sees while the aircraft moves: a long leg hands back every few seconds with the camera view, so it can describe or react on the way and not only at the waypoint.",
+				"Follow a route: the AI gives a line of points and the station flies it without stopping at each one while the AI keeps watching (simulator only). If the AI stops watching, the aircraft is held.",
+				"You can speak to the AI while it works: type in the AI pilot panel and it reads it at its next step. This also reaches an external AI connected over MCP.",
+				"The AI pilot panel opens with a real aircraft too. There the AI reads and plans only and never commands the aircraft, and the panel says so.",
+				"New switch \"Ask me before each action on the aircraft\": each action waits for your approval in a card in the panel.",
+				"The built-in pilot and an external AI over MCP now use the same tools under the same rules, and the built-in pilot gains the solar plan tools."
+			]
+		},
+		{
 			"version": "0.193.0",
 			"date": "2026-12-18",
 			"highlights": [
