@@ -2,6 +2,16 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.196.0",
+			"date": "2026-12-20",
+			"highlights": [
+				"A button that places, moves or shows a mark on the map now carries the picture of that mark, so what you see on the button is what you look for on the map.",
+				"Solar: Set on map shows the house of the home point, Pick on map the ring of the ground point, Edit plan a waypoint, and the site image, overview frame, probes, grid and flight labels each show their own mark.",
+				"Geofence, wind farms and the whiteboard of the AI pilot: Draw area shows the corners of the area, New and Edit wind farm the turbine as the map draws it, the facing button its arrow, and each whiteboard tool the mark it leaves.",
+				"Search shows the pin it drops, Preview mission the pin of a waypoint, and Move simulator the aircraft."
+			]
+		},
+		{
 			"version": "0.195.0",
 			"date": "2026-12-20",
 			"highlights": [
