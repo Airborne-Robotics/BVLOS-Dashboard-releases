@@ -2,6 +2,18 @@
 	"version": 1,
 	"releases": [
 		{
+			"version": "0.195.0",
+			"date": "2026-12-20",
+			"highlights": [
+				"Altitude editor: a large dialog of its own to give the ground its altitudes. The ground is drawn as a relief you turn, tilt, move and zoom, or from above, with the satellite photo of the site (chosen by its date) and the site image laid on it.",
+				"Each crossing of the grid has its own altitude: click to select, type the altitude beside its pin or drag the pin, select several with a box and change them together. A list shows every altitude given.",
+				"Installation in the editor shows the panels of the plan standing on the ground at their real size and height, each strip with its letter, and the probed panels in amber.",
+				"The editor stays smooth on large and sharp screens: the ground and everything on it are drawn by the graphics card.",
+				"A new grid spacing keeps the ground: the altitudes are worked out at the new crossings.",
+				"Map: a checkbox hides the flight labels, the satellite view no longer goes black on a long zoom out, and labels stay beside the plan."
+			]
+		},
+		{
 			"version": "0.194.0",
 			"date": "2026-12-18",
 			"highlights": [
